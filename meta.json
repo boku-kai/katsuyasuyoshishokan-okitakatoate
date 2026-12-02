@@ -1,0 +1,268 @@
+{
+ "id": "w323",
+ "repo": "katsuyasuyoshishokan-okitakatoate",
+ "repository": "https://github.com/boku-kai/katsuyasuyoshishokan-okitakatoate",
+ "title": "勝安芳書簡 大木喬任宛",
+ "writer": "勝海舟",
+ "script": "行書・草書",
+ "era": "幕末・明治",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/11900339",
+   "title": "〔勝安芳書簡　大木喬任宛〕",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/11900339",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/11900339/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/11900339/images/002.jpg",
+     "thumb": "ndl/11900339/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/11900339/R0000002",
+     "width": 7433,
+     "height": 3659,
+     "rect": [
+      1300,
+      150,
+      4900,
+      2750
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/11900340",
+   "title": "〔勝安芳書簡　大木喬任宛〕",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/11900340",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/11900340/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/11900340/images/003.jpg",
+     "thumb": "ndl/11900340/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/11900340/R0000003",
+     "width": 9484,
+     "height": 3683,
+     "rect": [
+      400,
+      150,
+      9084,
+      2800
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/11900341",
+   "title": "〔勝安芳書簡　大木喬任宛〕",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/11900341",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/11900341/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/11900341/images/002.jpg",
+     "thumb": "ndl/11900341/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/11900341/R0000002",
+     "width": 7497,
+     "height": 3690,
+     "rect": [
+      152,
+      96,
+      7225,
+      2866
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/11900342",
+   "title": "〔勝安芳書簡　大木喬任宛〕",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/11900342",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/11900342/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/11900342/images/002.jpg",
+     "thumb": "ndl/11900342/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/11900342/R0000002",
+     "width": 7496,
+     "height": 3685,
+     "rect": [
+      650,
+      150,
+      5000,
+      2750
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/11900343",
+   "title": "〔勝安芳書簡　大木喬任宛〕",
+   "year": 1890,
+   "source": "https://dl.ndl.go.jp/pid/11900343",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/11900343/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/11900343/images/002.jpg",
+     "thumb": "ndl/11900343/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/11900343/R0000002",
+     "width": 9462,
+     "height": 3685,
+     "rect": [
+      200,
+      150,
+      9020,
+      2760
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/11900344",
+   "title": "〔勝安芳書簡　大木喬任宛〕",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/11900344",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/11900344/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/11900344/images/002.jpg",
+     "thumb": "ndl/11900344/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/11900344/R0000002",
+     "width": 6053,
+     "height": 3685,
+     "rect": [
+      600,
+      150,
+      4300,
+      2730
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/11900345",
+   "title": "〔勝安芳書簡　大木喬任宛〕",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/11900345",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/11900345/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/11900345/images/003.jpg",
+     "thumb": "ndl/11900345/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/11900345/R0000003",
+     "width": 5782,
+     "height": 3685,
+     "rect": [
+      560,
+      140,
+      4100,
+      2560
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/11900346",
+   "title": "〔勝安芳書簡　大木喬任宛〕",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/11900346",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/11900346/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/11900346/images/003.jpg",
+     "thumb": "ndl/11900346/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/11900346/R0000003",
+     "width": 6032,
+     "height": 3832,
+     "rect": [
+      650,
+      150,
+      4250,
+      2750
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/11900347",
+   "title": "〔勝安芳書簡　大木喬任宛〕",
+   "year": 1874,
+   "source": "https://dl.ndl.go.jp/pid/11900347",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/11900347/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/11900347/images/003.jpg",
+     "thumb": "ndl/11900347/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/11900347/R0000003",
+     "width": 9477,
+     "height": 4281,
+     "rect": [
+      550,
+      130,
+      7600,
+      3360
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/11900348",
+   "title": "〔勝安芳書簡　大木喬任宛〕",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/11900348",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/11900348/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/11900348/images/004.jpg",
+     "thumb": "ndl/11900348/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/11900348/R0000004",
+     "width": 8891,
+     "height": 3559,
+     "rect": [
+      150,
+      130,
+      7950,
+      2650
+     ]
+    }
+   ]
+  }
+ ]
+}
